@@ -139,7 +139,7 @@ Route116_EventScript_ItemRepel:: @ 8290E92
 	end
 
 Route116_EventScript_ItemHPUp:: @ 8290E9F
-	finditem ITEM_HP_UP
+	finditem ITEM_PP_UP
 	end
 
 Route116_EventScript_ItemBindingBand:: @ 8290EAC
@@ -211,7 +211,7 @@ Route120_EventScript_ItemRevive:: @ 8290F7C
 	end
 
 Route121_EventScript_ItemCarbos:: @ 8290F89
-	finditem ITEM_CARBOS
+	finditem ITEM_COMET_SHARD
 	end
 
 Route121_EventScript_ItemRevive:: @ 8290F96
@@ -263,7 +263,7 @@ Route126_EventScript_ItemGreenShard:: @ 8291025
 	end
 
 Route127_EventScript_ItemZinc:: @ 8291032
-	finditem ITEM_ZINC
+	finditem ITEM_COMET_SHARD
 	end
 
 Route127_EventScript_ItemLaprasite:: @ 829103F
@@ -279,7 +279,7 @@ Route132_EventScript_ItemRareCandy:: @ 8291059
 	end
 
 Route132_EventScript_ItemProtein:: @ 8291066
-	finditem ITEM_PROTEIN
+	finditem ITEM_COMET_SHARD
 	end
 
 Route133_EventScript_ItemPearlString:: @ 8291073
@@ -295,7 +295,7 @@ Route133_EventScript_ItemMaxRevive:: @ 829108D
 	end
 
 Route134_EventScript_ItemCarbos:: @ 829109A
-	finditem ITEM_CARBOS
+	finditem ITEM_COMET_SHARD
 	end
 
 Route134_EventScript_ItemCometShard:: @ 82910A7
@@ -623,11 +623,11 @@ VictoryRoad_B2F_EventScript_ItemFullHeal:: @ 82914B7
 	end
 
 ArtisanCave_B1F_EventScript_ItemHPUp:: @ 82914C4
-	finditem ITEM_HP_UP
+	finditem ITEM_PP_UP
 	end
 
 ArtisanCave_1F_EventScript_ItemCarbos:: @ 82914D1
-	finditem ITEM_CARBOS
+	finditem ITEM_COMET_SHARD
 	end
 
 MagmaHideout_1F_EventScript_ItemRareCandy:: @ 82914DE

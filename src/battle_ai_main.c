@@ -3941,11 +3941,8 @@ static s16 AI_CheckViability(u8 battlerAtk, u8 battlerDef, u16 move, s16 score)
             //score += 8;
         break;
     case EFFECT_PURSUIT:
-        /*TODO
-        if (IsPredictedToSwitch(battlerDef, battlerAtk))
-            score += 3;
-        else if (IsPredictedToUsePursuitableMove(battlerDef, battlerAtk) && !MoveWouldHitFirst(move, battlerAtk, battlerDef)) //Pursuit against fast U-Turn
-            score += 3;*/
+        if (gDisableStructs[battlerAtk].isFirstTurn)
+            score += 5; // Freshly sent-in Pokémon should prioritize Pursuit to punish a switch or setup immediately.
         break;
     case EFFECT_RAPID_SPIN:
         IncreaseStatUpScore(battlerAtk, battlerDef, STAT_SPEED, &score);    // Gen 8 increases speed

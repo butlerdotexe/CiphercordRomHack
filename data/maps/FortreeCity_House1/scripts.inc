@@ -35,7 +35,6 @@ FortreeCity_House1_EventScript_Trader:: @ 8264FED
 	specialvar VAR_RESULT, GetTradeSpecies
 	copyvar VAR_0x800B, VAR_RESULT
 	compare VAR_RESULT, VAR_0x8009
-	goto_if_ne FortreeCity_House1_EventScript_NotRequestedMon
 	copyvar VAR_0x8004, VAR_0x8008
 	copyvar VAR_0x8005, VAR_0x800A
 	special CreateInGameTradePokemon
@@ -68,8 +67,7 @@ FortreeCity_House1_Text_WouldYouLikeToTrade: @ 826508D
 	.string "It's quite cute and rather nice.\p"
 	.string "This little one, I could trade with\n"
 	.string "pride!\p"
-	.string "Would you like to trade me a {STR_VAR_1}\n"
-	.string "for my {STR_VAR_2}?$"
+	.string "Would you like to trade?$"
 
 FortreeCity_House1_Text_PromiseIllBeGoodToIt: @ 8265128
 	.string "Oh, it's adorable!\n"
@@ -90,8 +88,7 @@ FortreeCity_House1_Text_WellThatsFineToo: @ 82651CB
 
 FortreeCity_House1_Text_SkittySoMuchCuterThanImagined: @ 826520E
 	.string "Giggle!\n"
-	.string "Did you know Karrablast would evolve?\l"
-	.string "Your Shelmet evolved too!$"
+	.string "It's so cute!$"
 
 FortreeCity_House1_Text_Zigzagoon: @ 8216597
 	.string "Zigzagoon: Gumomoh?$"

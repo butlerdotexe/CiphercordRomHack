@@ -3184,10 +3184,10 @@ static const struct LevelUpMove sMewLevelUpLearnset[] = {
 static const struct LevelUpMove sChikoritaLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TACKLE),
     LEVEL_UP_MOVE( 1, MOVE_GROWL),
-    LEVEL_UP_MOVE( 4, MOVE_VINE_WHIP),
+    LEVEL_UP_MOVE( 4, MOVE_ABSORB),
     LEVEL_UP_MOVE( 6, MOVE_POISON_POWDER),
     LEVEL_UP_MOVE( 9, MOVE_SYNTHESIS),
-    LEVEL_UP_MOVE(12, MOVE_RAZOR_LEAF), 
+    LEVEL_UP_MOVE(12, MOVE_MEGA_DRAIN), 
     LEVEL_UP_MOVE(15, MOVE_REFLECT),
     LEVEL_UP_MOVE(18, MOVE_MAGICAL_LEAF),
     LEVEL_UP_MOVE(20, MOVE_NATURAL_GIFT),
@@ -6941,7 +6941,7 @@ static const struct LevelUpMove sAzurillLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sSpoinkLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 1, MOVE_SPLASH),
+    LEVEL_UP_MOVE( 1, MOVE_SNARL),
     LEVEL_UP_MOVE( 7, MOVE_PSYWAVE),
     LEVEL_UP_MOVE(10, MOVE_ODOR_SLEUTH),
     LEVEL_UP_MOVE(14, MOVE_PSYBEAM),
@@ -14353,7 +14353,7 @@ static const struct LevelUpMove sGogoatLevelUpLearnset[] = {
 static const struct LevelUpMove sPanchamLevelUpLearnset[] = {
 	LEVEL_UP_MOVE( 1, MOVE_TACKLE),
 	LEVEL_UP_MOVE( 1, MOVE_LEER),
-	LEVEL_UP_MOVE( 7, MOVE_ARM_THRUST),
+	LEVEL_UP_MOVE( 7, MOVE_MACH_PUNCH),
 	LEVEL_UP_MOVE(10, MOVE_WORK_UP),
 	LEVEL_UP_MOVE(12, MOVE_KARATE_CHOP),
 	LEVEL_UP_MOVE(15, MOVE_COMET_PUNCH),

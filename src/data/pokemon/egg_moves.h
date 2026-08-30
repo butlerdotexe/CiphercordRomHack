@@ -3351,6 +3351,7 @@ const u16 gEggMoves[] = {
 
     egg_moves(PANCHAM,
         MOVE_QUASH,
+        MOVE_BULLET_PUNCH,
         MOVE_ME_FIRST,
         MOVE_QUICK_GUARD,
         MOVE_FOUL_PLAY,
@@ -3491,6 +3492,7 @@ const u16 gEggMoves[] = {
 
     egg_moves(ROWLET,
         MOVE_CONFUSE_RAY,
+        MOVE_AERIAL_ACE,
         MOVE_HAZE,
         MOVE_BATON_PASS),
 

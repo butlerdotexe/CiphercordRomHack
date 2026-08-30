@@ -320,13 +320,13 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_BIND] =
     {
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            .accuracy = 85,
+            .accuracy = 100,
         #else
-            .accuracy = 75,
+            .accuracy = 100,
         #endif
         .effect = EFFECT_TRAP,
-        .power = 15,
-        .type = TYPE_NORMAL,
+        .power = 50,
+        .type = TYPE_STEEL,
         .pp = 20,
         .secondaryEffectChance = 100,
         .target = MOVE_TARGET_SELECTED,
@@ -566,12 +566,12 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_WRAP] =
     {
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            .accuracy = 90,
+            .accuracy = 100,
         #else
-            .accuracy = 85,
+            .accuracy = 100,
         #endif
         .effect = EFFECT_TRAP,
-        .power = 15,
+        .power = 50,
         .type = TYPE_NORMAL,
         .pp = 20,
         .secondaryEffectChance = 100,
@@ -1329,11 +1329,11 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_FIRE_SPIN] =
     {
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            .power = 35,
-            .accuracy = 85,
+            .power = 50,
+            .accuracy = 100,
         #else
-            .power = 15,
-            .accuracy = 70,
+            .power = 50,
+            .accuracy = 100,
         #endif
         .effect = EFFECT_TRAP,
         .type = TYPE_FIRE,
@@ -2027,14 +2027,14 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_CLAMP] =
     {
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            .accuracy = 85,
+            .accuracy = 100,
             .pp = 15,
         #else
-            .accuracy = 75,
+            .accuracy = 100,
             .pp = 10,
         #endif
         .effect = EFFECT_TRAP,
-        .power = 35,
+        .power = 50,
         .type = TYPE_WATER,
         .secondaryEffectChance = 100,
         .target = MOVE_TARGET_SELECTED,
@@ -4019,11 +4019,11 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_WHIRLPOOL] =
     {
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            .power = 35,
-            .accuracy = 85,
+            .power = 50,
+            .accuracy = 100,
         #else
-            .power = 15,
-            .accuracy = 70,
+            .power = 50,
+            .accuracy = 100,
         #endif
         .effect = EFFECT_TRAP,
         .type = TYPE_WATER,
@@ -5266,11 +5266,11 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_SAND_TOMB] =
     {
         #if B_UPDATED_MOVE_DATA >= GEN_5
-            .power = 35,
-            .accuracy = 85,
+            .power = 50,
+            .accuracy = 100,
         #else
-            .power = 15,
-            .accuracy = 70,
+            .power = 50,
+            .accuracy = 100,
         #endif
         .effect = EFFECT_TRAP,
         .type = TYPE_GROUND,
@@ -9651,7 +9651,7 @@ const struct BattleMove gBattleMoves[MOVES_COUNT] =
     [MOVE_INFESTATION] =
     {
         .effect = EFFECT_TRAP,
-        .power = 20,
+        .power = 50,
         .type = TYPE_BUG,
         .accuracy = 100,
         .pp = 20,

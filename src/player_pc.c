@@ -227,6 +227,7 @@ static const struct ItemSlot sNewGamePCItems[] =
     { ITEM_POTION, 10 },
     { ITEM_RARE_CANDY, 999 },
     { ITEM_MASTER_BALL, 99 },
+    { ITEM_ORAN_BERRY, 99 },
     { ITEM_NONE, 0 }
 };
 

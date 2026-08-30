@@ -1005,10 +1005,10 @@ static const struct InGameTrade sIngameTrades[] =
 {
     [INGAME_TRADE_PAWNIARD] = 
     {
-        .nickname = _("Rook"), 
-        .species = SPECIES_PAWNIARD,
-        .ivs = {31, 31, 31, 15, 15, 15},
-        .abilityNum = 0, // Defiant
+        .nickname = _("Gambit"), 
+        .species = SPECIES_ROOKIDEE,
+        .ivs = {0, 0, 0, 0, 0, 0},
+        .abilityNum = 1, // Unnerve
         .otId = 38726,
         .conditions = {30, 5, 5, 5, 5},
         .personality = 0x84,
@@ -1018,52 +1018,52 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = MALE, 
         .sheen = 10,
         .requestedSpecies = SPECIES_GOTHITA,
-        .nature = NATURE_ADAMANT,
+        .nature = NATURE_BRAVE,
         .level = 15
 
     }, 
     [INGAME_TRADE_TROPIUS] = 
     {
-        .nickname = _("Bananana"), 
-        .species = SPECIES_TROPIUS,
-        .ivs = {31, 15, 31, 15, 15, 31},
-        .abilityNum = 1, // Aerilate / Solar Power
+        .nickname = _("Roxie"), 
+        .species = SPECIES_TOXEL,
+        .ivs = {0, 0, 0, 0, 0, 0},
+        .abilityNum = 0, // Rattled -> Punk Rock
         .otId = 73996,
         .conditions = {5, 5, 30, 5, 5},
         .personality = 0x6F,
-        .heldItem = ITEM_MUSCLE_BAND, 
+        .heldItem = ITEM_ABILITY_CAPSULE, 
         .mailNum = 0,
         .otName = _("Roman"), 
         .otGender = MALE, 
         .sheen = 10,
-        .requestedSpecies = SPECIES_CROAGUNK,
-        .nature = NATURE_JOLLY,
+        .requestedSpecies = SPECIES_TROPIUS,
+        .nature = NATURE_HARDY,
         .level = 21
     }, 
     [INGAME_TRADE_HAPPINY] = 
     {
-        .nickname = _("Happy"),
-        .species = SPECIES_HAPPINY,
-        .ivs = {31, 15, 31, 15, 15, 31},
-        .abilityNum = 0, // Natural Cure
+        .nickname = _("Lasagna"),
+        .species = SPECIES_SIZZLIPEDE,
+        .ivs = {0, 0, 0, 0, 0, 0},
+        .abilityNum = 1, // White Smoke
         .otId = 46285,
         .conditions = {5, 5, 5, 5, 30},
         .personality = 0x7F,
-        .heldItem = ITEM_WISE_GLASSES, 
+        .heldItem = ITEM_ABILITY_PATCH, 
         .mailNum = 1,
         .otName = _("Skylar"), 
         .otGender = MALE, 
         .sheen = 10,
         .requestedSpecies = SPECIES_PYUKUMUKU,
-        .nature = NATURE_BOLD,
-        .level = 32
+        .nature = NATURE_LONELY,
+        .level = 25
     }, 
     [INGAME_TRADE_KARRABLAST] = 
     {
-        .nickname = _("Escarslow"),
-        .species = SPECIES_KARRABLAST,
-        .ivs = {31, 31, 31, 0, 15, 15},
-        .abilityNum = 2, // No Guard
+        .nickname = _("Nirvana"),
+        .species = SPECIES_HATENNA,
+        .ivs = {0, 0, 0, 0, 0, 0},
+        .abilityNum = 2, // Magic Bounce
         .otId = 91481,
         .conditions = {5, 5, 5, 30, 5},
         .personality = 0x8B,
@@ -1073,8 +1073,8 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = FEMALE, 
         .sheen = 10,
         .requestedSpecies = SPECIES_SHELMET,
-        .nature = NATURE_BRAVE,
-        .level = 50
+        .nature = NATURE_MILD,
+        .level = 30
     }
 };
 

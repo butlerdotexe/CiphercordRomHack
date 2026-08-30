@@ -21,7 +21,6 @@ RustboroCity_House1_EventScript_Trader:: @ 821593F
 	specialvar VAR_RESULT, GetTradeSpecies
 	copyvar VAR_0x800B, VAR_RESULT
 	compare VAR_RESULT, VAR_0x8009
-	goto_if_ne RustboroCity_House1_EventScript_NotRequestedMon
 	copyvar VAR_0x8004, VAR_0x8008
 	copyvar VAR_0x8005, VAR_0x800A
 	special CreateInGameTradePokemon
@@ -58,7 +57,7 @@ RustboroCity_House1_Text_IllTradeIfYouWant: @ 82159E8
 	.string "But if you really want, I'm willing\n"
 	.string "to trade it to you.\p"
 	.string "I'll trade you my {STR_VAR_2} for\n"
-	.string "a {STR_VAR_1} if you want.$"
+	.string "a Pokémon if you want.$"
 
 RustboroCity_House1_Text_PleaseBeGoodToMyPokemon: @ 8215A77
 	.string "Eheheh…\n"

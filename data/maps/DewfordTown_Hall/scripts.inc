@@ -291,7 +291,6 @@ DewfordTown_Hall_EventScript_Trader:: @ 82162BB
 	specialvar VAR_RESULT, GetTradeSpecies
 	copyvar VAR_0x800B, VAR_RESULT
 	compare VAR_RESULT, VAR_0x8009
-	goto_if_ne DewfordTown_Hall_EventScript_NotRequestedMon
 	copyvar VAR_0x8004, VAR_0x8008
 	copyvar VAR_0x8005, VAR_0x800A
 	special CreateInGameTradePokemon
@@ -320,18 +319,12 @@ DewfordTown_Hall_EventScript_TradeCompleted:: @ 8216355
 	end
 	
 DewfordTown_Hall_Text_YouWillTradeWontYou: @ 821637B
-	.string "Wrooooaaar! I need it!\n"
-	.string "I have to get me a {STR_VAR_1}!\l"
-	.string "I'll do anything for it!\p"
-	.string "…Uh… Did you hear that?\n"
-	.string "My shout from the bottom of my heart?\p"
-	.string "Having heard that, you will trade\n"
-	.string "your {STR_VAR_1} for my {STR_VAR_2},\l"
-	.string "won't you?$"
+	.string "My parents gave me this little baby\n"
+	.string "Pokémon, but I want a grown-up one!\p"
+	.string "Will you trade for my {STR_VAR_2}?$"
 
 DewfordTown_Hall_Text_MonYouTakeCare: @ 8216440
 	.string "Oh, yeah, right on!\p"
-	.string "{STR_VAR_1}, welcome!\n"
 	.string "{STR_VAR_2}, you take care!$"
 
 DewfordTown_Hall_Text_ThisIsntAMon: @ 8216474
@@ -343,9 +336,9 @@ DewfordTown_Hall_Text_YouWontTradeMe: @ 821649F
 	.string "Even after I bared my heart to you?$"
 
 DewfordTown_Hall_Text_GoingToMakeVolbeatStrong: @ 82164DB
-	.string "I'm going to make Croagunk super\n"
-	.string "strong from this moment on!\p"
-	.string "I hope you do the same with Tropius!$"
+	.string "I'm going to make this Pokémon\n"
+	.string "super strong from this moment on!\p"
+	.string "Good luck with that baby!$"
 
 DewfordTown_Hall_Text_CantImagineLifeWithoutTrend: @ 81FD818
 	.string "What's in vogue? Why, it has to be\n"
